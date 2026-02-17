@@ -27,4 +27,10 @@ pet_4: dict[str, str] = {
     'owner': "Tatum"
 }
 
-pet_info: list = [pet_1, pet_2, pet_3, pet_3]
+pets: list = [pet_1, pet_2, pet_3, pet_4]
+
+# Unpack contents of dictionaries within 'pets' list using for loop
+pet_num = 0
+for pet in pets:
+    pet_num += 1
+    print(f"Pet {pet_num} is a {pet['animal'].title()} owned by {pet['owner']}")
